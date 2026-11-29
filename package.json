@@ -1,0 +1,17 @@
+{
+  "name": "socks5-greeting-frame-kit",
+  "version": "0.1.0",
+  "description": "Converts SOCKS5 method-negotiation handshake bytes to and from structured form.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
