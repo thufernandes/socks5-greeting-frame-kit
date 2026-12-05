@@ -60,3 +60,10 @@ The server's `METHOD_NO_ACCEPTABLE` (`0xff`) is a valid method value only in a
 method-selection reply. `encodeGreeting` will happily put it in a client
 greeting if you ask it to, because the protocol does not forbid it; whether a
 server treats it as meaningful is the server's policy.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
